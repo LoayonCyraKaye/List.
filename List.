@@ -1,0 +1,107 @@
+# Activity 1: Create a list of 3 fruits
+fruits = ["Apple", "Banana", "Orange"]
+
+# Print the list
+print(fruits)
+# Output: ['Apple', 'Banana', 'Orange']
+
+
+# Activity 2: Access first and last item
+fruits = ["apple", "banana", "cherry"]
+
+print(fruits[0])   # first item
+print(fruits[-1])  # last item
+
+
+# Activity 3: Count the number of items
+colors = ["red", "blue", "green", "yellow"]
+
+print(len(colors))
+# Output: 4
+
+
+# Activity 4: Replace "banana" with "orange"
+fruits = ["apple", "banana", "cherry"]
+
+fruits[1] = "orange"
+print(fruits)
+# Output: ['apple', 'orange', 'cherry']
+
+
+# Activity 5: Add items using append() and insert()
+fruits = ["apple", "banana"]
+
+fruits.append("mango")     
+fruits.insert(1, "grape")  
+
+print(fruits)
+# Output: ['apple', 'grape', 'banana', 'mango']
+
+
+# Activity 6: Remove items using remove() and pop()
+fruits = ["apple", "banana", "cherry"]
+
+fruits.remove("banana")  
+fruits.pop()             
+
+print(fruits)
+# Output: ['apple']
+
+
+# Activity 7: Print each item in the list
+animals = ["dog", "cat", "bird"]
+
+for animal in animals:
+    print(animal)
+
+
+# Activity 8: Print index and value using enumerate()
+numbers = [10, 20, 30]
+
+for index, value in enumerate(numbers):
+    print(index, ":", value)
+
+# Output:
+# 0 : 10
+# 1 : 20
+# 2 : 30
+
+
+# Activity 9: Check if "banana" is in the list
+fruits = ["apple", "banana", "cherry"]
+
+if "banana" in fruits:
+    print("banana is in the list")
+else:
+    print("banana is not in the list")
+
+
+# Activity 10: Sort list ascending and descending
+numbers = [5, 2, 9, 1]
+
+numbers.sort()
+print(numbers)  
+
+numbers.sort(reverse=True)
+print(numbers)  
+
+
+# Activity 11: Copy List
+list1 = ["a", "b", "c"]
+
+# Option 1: slice
+list2 = list1[:]
+print(list2)
+
+# Option 2: list() constructor
+list2 = list(list1)
+print(list2)
+
+# Option 3: copy() method
+list2 = list1.copy()
+print(list2)
+
+# Option 4: deepcopy
+import copy
+list2 = copy.deepcopy(list1)
+print(list2)
